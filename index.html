@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rock Paper Scissors</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Background Container -->
+  <div class="relative min-h-screen w-full">
+    <!-- Dark Horizon Glow -->
+    <div
+      class="absolute inset-0 z-0"
+      style="background: radial-gradient(125% 125% at 50% 90%, #000 40%, #062c7c 100%);"
+    ></div>
+
+    <!-- Game Content -->
+    <div class="game relative z-10">
+      <h1>Rock Paper Scissors</h1>
+      
+      <!-- Hands Section -->
+      <div class="hands">
+        <div class="player">
+          <h2>Player</h2>
+          <div class="hand" id="player-hand">✊</div>
+        </div>
+        <h2>v/s</h2>
+        <div class="computer">
+          <h2>Computer</h2>
+          <div class="hand" id="computer-hand">✊</div>
+        </div>
+      </div>
+
+      <!-- Score Section -->
+      <div class="scoreboard">
+        <p>Won: <span id="won">0</span></p>
+        <p>Lost: <span id="lost">0</span></p>
+        <p>Draw: <span id="draw">0</span></p>
+      </div>
+
+      <!-- Buttons Section -->
+      <div class="options">
+        <button id="rock">✊ Rock</button>
+        <button id="paper">✋ Paper</button>
+        <button id="scissors">✌️ Scissors</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
